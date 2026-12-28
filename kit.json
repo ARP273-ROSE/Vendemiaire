@@ -106,7 +106,9 @@
     "tests/test_phase3.py",
     "tests/test_phase4.py",
     "tests/test_phase5.py",
-    "tests/test_signature_maj.py"
+    "tests/test_signature_maj.py",
+    "tests/test_certificats.py",
+    "tests/test_maj_non_verifiee.py"
   ],
   "copies": [
     {
