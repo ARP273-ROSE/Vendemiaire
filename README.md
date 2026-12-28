@@ -25,6 +25,10 @@ Sur la page **Releases** du dépôt :
 | macOS Intel | `Vendemiaire-macos-x86_64.dmg` |
 | Linux x86_64 / ARM64 | `Vendemiaire-linux-x86_64.tar.gz` / `Vendemiaire-linux-arm64.tar.gz`, puis `./installer.sh` (sans sudo) |
 
+Sous Linux, la caméra (codes-barres, photos) demande la bibliothèque système **libva** (exigée par Qt 6.12.1), souvent
+déjà présente. Sinon : `sudo apt install libva2 libva-drm2` (Debian, Ubuntu), `sudo dnf install libva` (Fedora) ou
+`sudo pacman -S libva` (Arch). Sans elle, tout le reste fonctionne.
+
 Le paquet est autonome (Python, Qt) et embarque **Tesseract** (lecture des étiquettes, modèles français et
 anglais) et **Tectonic** (PDF LaTeX) avec un cache de paquets LaTeX : tout fonctionne hors ligne.
 L'application se **met à jour toute seule** (elle le propose au démarrage) ; vos données ne sont jamais

@@ -25,6 +25,10 @@ On the repository's **Releases** page:
 | macOS Intel | `Vendemiaire-macos-x86_64.dmg` |
 | Linux x86_64 / ARM64 | `Vendemiaire-linux-x86_64.tar.gz` / `Vendemiaire-linux-arm64.tar.gz`, then `./installer.sh` (no sudo) |
 
+On Linux, the camera (barcodes, photos) needs the **libva** system library (required by Qt 6.12.1), often already
+present. Otherwise: `sudo apt install libva2 libva-drm2` (Debian, Ubuntu), `sudo dnf install libva` (Fedora) or
+`sudo pacman -S libva` (Arch). Without it, everything else works.
+
 The package is self-contained (Python, Qt) and bundles **Tesseract** (label reading, French and English
 models) and **Tectonic** (LaTeX PDFs) with a cache of LaTeX packages: everything works offline. The
 application **updates itself** (it offers to at start-up); your data are never touched. Installers are

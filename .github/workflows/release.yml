@@ -209,7 +209,7 @@ jobs:
           sudo apt-get install -y -qq xvfb poppler-utils libegl1 libgl1 libxkbcommon-x11-0 \
             libdbus-1-3 libfontconfig1 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 \
             libxcb-randr0 libxcb-render-util0 libxcb-shape0 libxcb-xinerama0 libxcb-cursor0 \
-            libxcb-xkb1 libpulse0 libasound2t64 \
+            libxcb-xkb1 libpulse0 libasound2t64 libva2 libva-drm2 \
             libnss3 libxcomposite1 libxdamage1 libxrandr2 libxtst6 libxkbfile1 libxshmfence1 libgbm1 libminizip1
           pip install -q pytest cryptography -r "${{ steps.kit.outputs.requirements }}"
       - name: Essais
@@ -566,14 +566,14 @@ jobs:
             libegl1 libgl1 libxkbcommon-x11-0 libdbus-1-3 libfontconfig1 \
             libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-randr0 \
             libxcb-render-util0 libxcb-shape0 libxcb-xinerama0 libxcb-cursor0 \
-            libxcb-xkb1 libpulse0 libasound2t64 binutils \
+            libxcb-xkb1 libpulse0 libasound2t64 libva2 libva-drm2 binutils \
             libnss3 libxcomposite1 libxdamage1 libxrandr2 libxtst6 libxkbfile1 \
             libxshmfence1 libgbm1 libminizip1 || \
           sudo apt-get install -y -qq \
             libegl1 libgl1 libxkbcommon-x11-0 libdbus-1-3 libfontconfig1 \
             libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-randr0 \
             libxcb-render-util0 libxcb-shape0 libxcb-xinerama0 libxcb-cursor0 \
-            libxcb-xkb1 binutils
+            libxcb-xkb1 binutils libva2 libva-drm2
 
       - name: Construire le paquet
         env:
